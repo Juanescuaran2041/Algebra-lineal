@@ -1,0 +1,31 @@
+INSTRUCCIONES DE USO RÁPIDO
+===========================
+
+PARA USUARIOS DE WINDOWS:
+------------------------
+1. Haz doble clic en el archivo "iniciar.bat"
+2. Espera a que se abra la ventana de terminal
+3. Se abrirá automáticamente en http://127.0.0.1:8000/
+4. ¡Listo! La aplicación está funcionando
+
+PARA USUARIOS DE MAC/LINUX:
+---------------------------
+1. Abre una terminal en esta carpeta
+2. Ejecuta: chmod +x iniciar.sh
+3. Ejecuta: ./iniciar.sh
+4. Abre tu navegador en http://127.0.0.1:8000/
+5. ¡Listo! La aplicación está funcionando
+
+¿PROBLEMAS?
+-----------
+- Asegúrate de tener Python 3.8 o superior instalado
+- Si el puerto 8000 está ocupado, espera unos segundos y vuelve a intentar
+- Presiona Ctrl+C en la terminal para detener el servidor
+
+¿QUÉ PUEDES HACER?
+------------------
+✓ Operaciones con matrices (suma y multiplicación)
+✓ Resolver sistemas de ecuaciones (métodos de Cramer e Inversa)
+✓ Operaciones con vectores (suma, producto punto, producto cruz)
+
+¡Disfruta la calculadora de Álgebra Lineal!

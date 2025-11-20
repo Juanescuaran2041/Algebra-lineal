@@ -1,0 +1,214 @@
+# INSTRUCCIONES DE ENVÍO DEL PROYECTO
+
+Hay varias formas de enviar este proyecto a tus compañeros. Elige la que mejor se adapte a tu caso.
+
+---
+
+## OPCIÓN 1: Enviar como ZIP (Recomendado para principiantes)
+
+Esta es la opción más simple si todos están en la misma red o usas correo electrónico.
+
+### Paso 1: Preparar la carpeta
+
+1. Abre el Explorador de archivos
+2. Ve a: `C:\Users\Patrick\Desktop\PROYECTO ALGEBRA LINEAL`
+3. **Antes de comprimir, elimina estas carpetas** para reducir el tamaño:
+   - `venv/` (el entorno virtual)
+   - `__pycache__/` (archivos compilados)
+   - `.git/` (si existe)
+
+### Paso 2: Crear el ZIP
+
+1. Click derecho en la carpeta `PROYECTO ALGEBRA LINEAL`
+2. Selecciona: "Enviar a" → "Carpeta comprimida (ZIP)"
+3. Se creará un archivo `PROYECTO ALGEBRA LINEAL.zip`
+
+### Paso 3: Enviar a tus compañeros
+
+- **Por correo**: Adjunta el ZIP
+- **Por OneDrive/Drive**: Comparte el link
+- **Por USB**: Copia el ZIP
+- **Por WhatsApp/Telegram**: Envía el archivo
+
+### Paso 4: Tus compañeros descomprimen
+
+1. Hacen clic derecho en el ZIP
+2. Seleccionan: "Extraer todo..."
+3. Guardan en su carpeta deseada
+4. Siguen los pasos de instalación del README.md
+
+---
+
+## OPCIÓN 2: Usar GitHub (Mejor para colaboración)
+
+Esta opción es ideal si necesitan trabajar juntos en el proyecto.
+
+### Paso 1: Crear repositorio en GitHub
+
+1. Ve a [github.com](https://github.com)
+2. Crea una cuenta (si no tienes)
+3. Haz clic en "+" → "New repository"
+4. Nombre: `algebra-lineal-calculadora`
+5. Descripción: "Calculadora de Álgebra Lineal con Django"
+6. Selecciona "Public" (para que todos puedan acceder)
+7. Haz clic en "Create repository"
+
+### Paso 2: Inicializar Git localmente
+
+```bash
+cd "C:\Users\Patrick\Desktop\PROYECTO ALGEBRA LINEAL"
+
+# Inicializar repositorio git
+git init
+
+# Agregar todos los archivos
+git add .
+
+# Crear primer commit
+git commit -m "Commit inicial: Calculadora de Álgebra Lineal"
+
+# Agregar el repositorio remoto (reemplaza USERNAME con tu usuario de GitHub)
+git remote add origin https://github.com/USERNAME/algebra-lineal-calculadora.git
+
+# Cambiar rama a main
+git branch -M main
+
+# Subir al repositorio
+git push -u origin main
+```
+
+### Paso 3: Compartir con compañeros
+
+1. Ve a tu repositorio en GitHub
+2. Haz clic en el botón verde "Code"
+3. Copia el link HTTPS (ej: `https://github.com/USERNAME/algebra-lineal-calculadora.git`)
+4. Envía el link a tus compañeros
+
+### Paso 4: Tus compañeros clonan el proyecto
+
+```bash
+git clone https://github.com/USERNAME/algebra-lineal-calculadora.git
+cd algebra-lineal-calculadora
+
+# Crear entorno virtual
+python -m venv venv
+
+# Activar (Windows)
+venv\Scripts\activate
+
+# Instalar dependencias
+pip install -r requirements.txt
+
+# Ejecutar
+python manage.py runserver
+```
+
+---
+
+## OPCIÓN 3: Usar Google Drive o OneDrive
+
+Útil si todos tienen acceso a la nube.
+
+### Paso 1: Comprimir el proyecto
+
+Sigue los pasos 1-2 de la **Opción 1**
+
+### Paso 2: Subir a la nube
+
+**Google Drive:**
+1. Ve a [drive.google.com](https://drive.google.com)
+2. Haz clic en "Nuevo" → "Cargar archivo"
+3. Selecciona el ZIP
+4. Espera a que suba
+5. Click derecho → "Compartir"
+6. Ingresa los emails de tus compañeros
+7. Cambia permisos a "Editor" o "Visualizador"
+
+**OneDrive:**
+1. Ve a [onedrive.live.com](https://onedrive.live.com)
+2. Carga el ZIP
+3. Haz clic derecho → "Compartir"
+4. Copia el link y envía a tus compañeros
+
+### Paso 3: Tus compañeros descargan y descomprimen
+
+1. Abren el link que les enviaste
+2. Descargan el ZIP
+3. Descomprimen
+4. Siguen el README.md
+
+---
+
+## OPCIÓN 4: Usar un USB
+
+Para entrega en persona o en la misma aula.
+
+### Paso 1: Preparar
+
+1. Elimina carpetas grandes (`venv/`, `__pycache__/`, `.git/`)
+2. Comprime como ZIP (Opción 1)
+
+### Paso 2: Copiar a USB
+
+1. Conecta el USB a tu computadora
+2. Copia el ZIP al USB
+3. Entrega el USB a tus compañeros
+
+### Paso 3: Tus compañeros
+
+1. Copian el ZIP del USB a su computadora
+2. Descomprimen
+3. Siguen el README.md
+
+---
+
+## COMPARACIÓN DE OPCIONES
+
+| Opción | Ventajas | Desventajas | Ideal para |
+|--------|----------|-------------|-----------|
+| **ZIP** | Simple, rápido | No hay control de versiones | Entrega puntual |
+| **GitHub** | Colaboración, historial | Requiere cuenta | Trabajo en equipo |
+| **Cloud Drive** | Fácil acceso | Límites de almacenamiento | Distribución rápida |
+| **USB** | Sin internet | Cambios manuales | Entrega en persona |
+
+---
+
+## DESPUÉS DE LA ENTREGA
+
+Una vez que tus compañeros tengan el proyecto, deben:
+
+1. **Descomprimir** o clonar el repositorio
+2. **Crear un entorno virtual** (venv)
+3. **Instalar dependencias** con `requirements.txt`
+4. **Ejecutar migraciones** (opcional, ya están hechas)
+5. **Iniciar el servidor** con `python manage.py runserver`
+6. **Acceder a** `http://localhost:8000/`
+
+---
+
+## RECOMENDACIONES FINALES
+
+- **Si es para un proyecto escolar**: Usa ZIP o GitHub
+- **Si necesitan colaborar**: GitHub es mejor
+- **Si es entrega única**: ZIP o Cloud Drive
+- **Si trabajan en aula**: USB
+
+---
+
+## PREGUNTAS FRECUENTES
+
+**P: ¿Mis compañeros necesitan Python instalado?**
+R: Sí, necesitan Python 3.8+ y pip
+
+**P: ¿Se puede cambiar el puerto 8000?**
+R: Sí, ejecuta: `python manage.py runserver 8001`
+
+**P: ¿La base de datos se incluye?**
+R: Sí (db.sqlite3), pero pueden borrarla y crear una nueva
+
+**P: ¿Necesitan la carpeta venv?**
+R: No, ellos crean su propia con `python -m venv venv`
+
+---
+
+¡Buen envío! 🚀
